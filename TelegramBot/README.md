@@ -9,7 +9,7 @@
 ![Mistral](https://img.shields.io/badge/Mistral%207B-FA520F?style=for-the-badge)
 ![Telegram](https://img.shields.io/badge/Telegram%20Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 
-[⬅ Назад к портфолио](../../README.md)
+[⬅ Назад к портфолио](../README.md)
 
 </div>
 

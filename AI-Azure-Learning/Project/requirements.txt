@@ -1,0 +1,11 @@
+# Только стандартные библиотеки + Jupyter. Никаких azure-* SDK.
+# Claude CLI ставится отдельно через npm:
+#   npm install -g @anthropic-ai/claude-code
+#   claude /login
+
+jupyter
+ipykernel
+
+# Опционально — для предпросмотра скриншота в notebook
+Pillow
+matplotlib

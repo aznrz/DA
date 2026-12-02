@@ -2,7 +2,7 @@
 
 # 📊 Портфолио по аналитике данных
 
-**Power BI · SQL · Python · Apache Airflow · JavaScript · локальные LLM**
+**Power BI · SQL · Python · Apache Airflow · JavaScript · Azure AI · LLM**
 
 [![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](PowerBI/)
 [![Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)](Airflow/)
@@ -10,7 +10,8 @@
 [![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](SQL/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](Airflow/ETL_Airflow_Project/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](Web/Quiz/)
-[![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)](AI/TelegramBOT_7B_Q4/)
+[![Azure AI](https://img.shields.io/badge/Azure%20AI-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](AI-Azure-Learning/)
+[![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)](TelegramBot/)
 
 Проекты с полным циклом работы с данными: сбор → очистка → хранилище → модель → дашборд → выводы.
 
@@ -28,9 +29,10 @@
 | 👥 | [**HR Analytics**](PowerBI/HR_Analytics/) | Текучесть персонала и группы риска | Power BI · DAX · Power Query |
 | 🎯 | [**Managers Sales Plan**](PowerBI/ManagersSalesPlan/) | KPI менеджеров: факт против плана | Power BI · SQL · Power Automate |
 | ⚙️ | [**ETL Airflow Project**](Airflow/ETL_Airflow_Project/) | Пайплайн CSV + Excel → PostgreSQL → звёздная схема | Airflow · Python · SQL · Docker |
-| 🗄️ | [**Customer & Transactions SQL**](SQL/) | Средний чек, сегменты по полу и возрасту, динамика | MySQL · CTE · оконные функции |
+| 🗄️ | [**SQL-кейсы**](SQL/) | Когорты, RFM, воронки, оконные функции, gaps & islands | PostgreSQL · MySQL · CTE · оконные функции |
 | 🍥 | [**Quiz PWA**](Web/Quiz/) | Адаптивный квиз: интервальные повторения, оценка готовности, рекомендации | JavaScript · Firebase · Cloudflare Workers |
-| 🤖 | [**AI Mentor Bot**](AI/TelegramBOT_7B_Q4/) | Локальный ИИ-помощник аналитика в Telegram | Python · Ollama · Mistral 7B |
+| ☁️ | [**AI Azure Learning**](AI-Azure-Learning/) | Курс Azure AI: речь, зрение, NLP, GenAI + конвейер разбора отзывов | Azure AI Services · Azure OpenAI · Python |
+| 🤖 | [**AI Mentor Bot**](TelegramBot/) | Локальный ИИ-помощник аналитика в Telegram | Python · Ollama · Mistral 7B |
 
 ---
 
@@ -108,17 +110,20 @@ Excel ─┘
 
 ## 🗄️ SQL
 
-### Customer & Transactions Analysis
+> Шесть разборов аналитических задач. В каждом: бизнес-вопрос, код, объяснение логики, результат на данных и выводы.
 
-> Анализ клиентов и транзакций в MySQL: от создания таблиц до помесячной и поквартальной аналитики.
+| Кейс | Что решает |
+|---|---|
+| [Клиенты и транзакции](SQL/01_customer_transactions/) | Постоянные клиенты, средний чек, сегменты по полу и возрасту (MySQL) |
+| [Когортный анализ](SQL/02_cohort_retention/) | Матрица удержания, удержание по каналам |
+| [RFM-сегментация](SQL/03_rfm_segmentation/) | Сегменты клиентов и их вклад в выручку |
+| [Воронка конверсии](SQL/04_funnel_conversion/) | Где теряются новички, время до первой покупки |
+| [Оконные функции](SQL/05_window_functions/) | MoM, накопленный итог, скользящее среднее, топ-N в группе |
+| [Gaps & islands](SQL/06_sessions_and_streaks/) | Сессии из сырых кликов, серии месяцев подряд |
 
-- Постоянные клиенты, которые покупали все 12 месяцев: средний чек и траты в месяц
-- Помесячно: число операций, уникальные клиенты, выручка, доля месяца от года
-- Доли операций и выручки по полу (M / F / NA) через оконные функции
-- Возрастные группы с шагом 10 лет, поквартальная динамика
-- Средний чек считается по чекам, а не по строкам: позиции сначала собираются в чек
+CTE · оконные функции (`LAG`, `NTILE`, `DENSE_RANK`, рамки `ROWS`) · pivot через `FILTER` · перцентили · `generate_series`
 
-**[→ Разбор всех запросов с кодом и объяснениями](SQL/)**
+**[→ Все SQL-кейсы](SQL/)**
 
 ---
 
@@ -143,6 +148,23 @@ Excel ─┘
 
 ## 🤖 AI
 
+### AI Azure Learning
+
+> Практика по курсу Microsoft Azure AI Services: 5 недель по разным областям ИИ и финальный проект.
+
+| Неделя | Область | Что сделано |
+|:-:|---|---|
+| 1 | Речь и перевод | Синтез речи по SSML, голосовой переводчик |
+| 2 | Компьютерное зрение | Анализ изображений, OCR, разбор чеков (Form Recognizer) |
+| 3 | Анализ текста | Тональность и opinion mining, медицинские сущности, фейковые отзывы |
+| 4 | Генеративный ИИ | GPT-4o, DALL·E 3, автосборка презентаций `.pptx` |
+
+**Финальный проект: Feedback Triage.** Конвейер для отелей и туроператоров: OCR скриншота отзыва → перевод → тональность по аспектам → сводка менеджеру с приоритетом ответа. Разбор одного отзыва занимает 20–40 секунд вместо 5–15 минут вручную.
+
+**[→ Подробнее о проекте](AI-Azure-Learning/)**
+
+---
+
 ### AI Mentor Bot
 
 > Локальный ИИ-ассистент для аналитиков в Telegram. Модель работает на вашем компьютере, данные не уходят в облако.
@@ -157,7 +179,7 @@ Excel ─┘
 | **Q4** | **8–10 ГБ** | **Оптимально, по умолчанию** |
 | Q8 | 12–16 ГБ | Максимальная точность |
 
-**[→ Подробнее о проекте](AI/TelegramBOT_7B_Q4/)**
+**[→ Подробнее о проекте](TelegramBot/)**
 
 ---
 
@@ -170,7 +192,7 @@ Excel ─┘
 | Хранилища | PostgreSQL, MySQL |
 | ETL и автоматизация | Apache Airflow, Docker, Power Automate, REST API |
 | Веб и облако | Firebase (Auth, Firestore), Cloudflare Workers, PWA, Playwright |
-| AI и LLM | Ollama, Mistral 7B, Telegram Bot API |
+| AI и LLM | Azure AI Services (Speech, Vision, Language), Azure OpenAI, Claude Code, Ollama, Mistral 7B, Telegram Bot API |
 | Источники | Excel, CSV, SharePoint, HH API |
 | Моделирование | Star Schema, слои raw / staging / mart, проверки качества данных |
 

@@ -1,0 +1,13 @@
+azure-ai-textanalytics
+azure-core
+azure-cognitiveservices-speech
+azure-ai-formrecognizer
+azure-cognitiveservices-vision-computervision
+requests
+matplotlib
+pillow
+numpy
+ipykernel
+nbclient
+nbformat
+python-dotenv

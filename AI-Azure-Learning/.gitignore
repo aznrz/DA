@@ -1,0 +1,14 @@
+.venv/
+.venv-1/
+**/.venv/
+**/.venv-1/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.env
+bot.log
+bot.err.log
+.claude/settings.local.json
