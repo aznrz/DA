@@ -1,0 +1,16 @@
+order_id,customer,city,order_date,amount,status
+1001, Aida Sarsenova ,Almaty,2024-03-02,12500,completed
+1002,Timur Akhmetov,astana,2024-03-02,8 400,completed
+1003,Dana Nurlanova,Almaty,2024-03-03,,cancelled
+1004,Aida Sarsenova,ALMATY,2024-03-05,15200,completed
+1005,Arman Bekov,Shymkent,2024-03-05,6100,completed
+1006,Timur Akhmetov,Astana,2024-03-07,9900,refunded
+1007,Madina Omarova,Almaty,2024-03-08,21000,completed
+1008,Arman Bekov,Shymkent,2024-03-10,abc,completed
+1009,Dana Nurlanova,Almaty,2024-03-11,7300,completed
+1010,Ruslan Ibrayev,Karaganda,2024-03-11,5400,completed
+1011,Madina Omarova,almaty,2024-03-12,18750,completed
+1012,Aida Sarsenova,Almaty,2024-03-14,9800,completed
+1013,Ruslan Ibrayev,Karaganda,2024-03-15,4200,completed
+1014,Timur Akhmetov,Astana,2024-03-15,11300,completed
+1015,Madina Omarova,Almaty,2024-03-18,16400,completed

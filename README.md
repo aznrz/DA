@@ -6,7 +6,7 @@
 
 [![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](PowerBI/)
 [![Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)](Airflow/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#-стек-технологий)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](Python/)
 [![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](SQL/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](Airflow/ETL_Airflow_Project/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](Web/Quiz/)
@@ -15,7 +15,7 @@
 
 Проекты с полным циклом работы с данными: сбор → очистка → хранилище → модель → дашборд → выводы.
 
-[Проекты](#-проекты) · [Power BI](#-power-bi) · [Data Engineering](#%EF%B8%8F-data-engineering) · [SQL](#%EF%B8%8F-sql) · [Web](#-web) · [AI](#-ai) · [Стек](#-стек-технологий) · [Контакты](#-контакты)
+[Проекты](#-проекты) · [Power BI](#-power-bi) · [Data Engineering](#%EF%B8%8F-data-engineering) · [SQL](#%EF%B8%8F-sql) · [Python](#-python) · [Web](#-web) · [AI](#-ai) · [Стек](#-стек-технологий) · [Контакты](#-контакты)
 
 </div>
 
@@ -30,6 +30,7 @@
 | 🎯 | [**Managers Sales Plan**](PowerBI/ManagersSalesPlan/) | KPI менеджеров: факт против плана | Power BI · SQL · Power Automate |
 | ⚙️ | [**ETL Airflow Project**](Airflow/ETL_Airflow_Project/) | Пайплайн CSV + Excel → PostgreSQL → звёздная схема | Airflow · Python · SQL · Docker |
 | 🗄️ | [**SQL-кейсы**](SQL/) | Когорты, RFM, воронки, оконные функции, gaps & islands | PostgreSQL · MySQL · CTE · оконные функции |
+| 🐍 | [**Python-ноутбуки**](Python/) | EDA 7 млн авиарейсов и продаж Walmart, статистика и A/B, продуктовые метрики | pandas · SciPy · statsmodels · scikit-learn |
 | 🍥 | [**Quiz PWA**](Web/Quiz/) | Адаптивный квиз: интервальные повторения, оценка готовности, рекомендации | JavaScript · Firebase · Cloudflare Workers |
 | ☁️ | [**AI Azure Learning**](AI-Azure-Learning/) | Курс Azure AI: речь, зрение, NLP, GenAI + конвейер разбора отзывов | Azure AI Services · Azure OpenAI · Python |
 | 🤖 | [**AI Mentor Bot**](TelegramBot/) | Локальный ИИ-помощник аналитика в Telegram | Python · Ollama · Mistral 7B |
@@ -127,6 +128,24 @@ CTE · оконные функции (`LAG`, `NTILE`, `DENSE_RANK`, рамки `
 
 ---
 
+## 🐍 Python
+
+> Пять проектов в Jupyter: в каждом вопрос бизнеса, анализ, графики и таблица выводов.
+
+<img src="Python/02_eda_flights/images/hourly.png" alt="Вылеты и задержки по часам" width="100%">
+
+| Проект | Главный вывод |
+|---|---|
+| [Основы Python для аналитика](Python/01_python_basics/) | Очистка «грязной» выгрузки на чистом Python; сборщик вакансий через HH API |
+| [Авиаперелёты США 2008](Python/02_eda_flights/) | 7 млн рейсов: отменяется 1,96%, утром рейсы пунктуальны, к вечеру задержки копятся |
+| [Продажи Walmart](Python/03_eda_walmart/) | Black Friday даёт +41%; флаг Christmas стоит не на той неделе; макрофакторы почти не влияют |
+| [Статистика и A/B-тесты](Python/04_statistics/) | Как выбрать тест под вопрос; эффект программы лояльности по DiD — +24 $ на магазин в месяц |
+| [Продуктовые метрики](Python/05_product_metrics/) | Клиент из рекомендаций ценнее рекламного в 2,6 раза; 14% клиентов дают 31% выручки |
+
+**[→ Все Python-проекты](Python/)**
+
+---
+
 ## 🍥 Web
 
 ### Quiz PWA
@@ -188,7 +207,7 @@ CTE · оконные функции (`LAG`, `NTILE`, `DENSE_RANK`, рамки `
 | Область | Инструменты |
 |---|---|
 | BI и визуализация | Power BI, DAX, Power Query (M) |
-| Языки | Python, SQL, JavaScript |
+| Языки | Python (pandas, NumPy, SciPy, statsmodels, scikit-learn), SQL, JavaScript |
 | Хранилища | PostgreSQL, MySQL |
 | ETL и автоматизация | Apache Airflow, Docker, Power Automate, REST API |
 | Веб и облако | Firebase (Auth, Firestore), Cloudflare Workers, PWA, Playwright |
